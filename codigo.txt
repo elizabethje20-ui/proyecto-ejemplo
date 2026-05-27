@@ -1,1 +1,2 @@
 Codigo en fase de desarrollo
+Nueva funcion de prueba implementada.
